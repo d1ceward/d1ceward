@@ -4,7 +4,6 @@
 
 [![d1ceward.com](https://raw.githubusercontent.com/d1ceward/d1ceward/master/portfolio.svg)](https://www.d1ceward.com/)
 [![Twitter](https://raw.githubusercontent.com/d1ceward/d1ceward/master/twitter.svg)](https://twitter.com/d1ceward)
-<a rel="me" href="https://social.forgesparks.com/@d1ceward">![Mastodon](https://raw.githubusercontent.com/d1ceward/d1ceward/master/mastodon.svg)</a>
 [![StackOverflow](https://raw.githubusercontent.com/d1ceward/d1ceward/master/stackoverflow.svg)](https://stackoverflow.com/users/7970365/d1ceward?tab=profile)
 
 I'm a french 29 years old developper living in France 🇫🇷, passionate about technology and nordic mythology.
