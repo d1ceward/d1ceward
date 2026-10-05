@@ -6,7 +6,7 @@
 [![Twitter](https://raw.githubusercontent.com/d1ceward/d1ceward/master/twitter.svg)](https://twitter.com/d1ceward)
 [![StackOverflow](https://raw.githubusercontent.com/d1ceward/d1ceward/master/stackoverflow.svg)](https://stackoverflow.com/users/7970365/d1ceward?tab=profile)
 
-I'm a french 29 years old developper living in France 🇫🇷, passionate about technology and nordic mythology.
+I'm a french 30 years old developper living in France 🇫🇷, passionate about technology and nordic mythology.
 
 Amateur guitarist 🎸
 
