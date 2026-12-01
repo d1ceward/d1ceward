@@ -15,7 +15,7 @@ Amateur guitarist 🎸 and proud dad to a wonderful little girl 👧💖
 
 :video_game: **Indie studio:** [ForgeSparks](https://www.forgesparks.com/), my solo game studio
 
-:rocket: **Coming to Steam:** **Abyssal Station**, followed by **Nullpunkt**
+:rocket: **On Steam:** [Abyssal Station](https://store.steampowered.com/app/3010690/Abyssal_Station/), with **Nullpunkt** up next
 
 :pause_button: **On hold:** **Havoc**, a web browser economy game written in Crystal, back after Nullpunkt
 
