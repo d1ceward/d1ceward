@@ -6,7 +6,6 @@
 [![Twitter](https://raw.githubusercontent.com/d1ceward/d1ceward/master/twitter.svg)](https://twitter.com/d1ceward)
 [![StackOverflow](https://raw.githubusercontent.com/d1ceward/d1ceward/master/stackoverflow.svg)](https://stackoverflow.com/users/7970365/d1ceward?tab=profile)
 [![Steam](https://raw.githubusercontent.com/d1ceward/d1ceward/master/steam.svg)](https://steamcommunity.com/id/d1ceward)
-[![Instagram](https://raw.githubusercontent.com/d1ceward/d1ceward/master/instagram.svg)](https://www.instagram.com/d1ceward/)
 
 I'm a 30 years old French developer 🇫🇷, passionate about technology and Nordic mythology.
 Amateur guitarist 🎸 and proud dad to a wonderful little girl 👧💖
